@@ -1,0 +1,62 @@
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    background-color: #f8f8f8;
+  }
+  
+  .big {
+    width: 500px;
+    height: 300px;
+    position: relative;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  }
+  .big img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    pointer-events: none;
+    z-index: 0;
+  }
+  
+  .big img:target {
+    opacity: 1;
+    z-index: 2;
+    pointer-events: auto;
+  }
+  
+  .big:not(:has(img:target)) img:first-child {
+    opacity: 1;
+    z-index: 1;
+    pointer-events: auto;
+  }
+  
+  .small {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+  }
+  
+  .small img {
+    width: 100px;
+    height: 60px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: box-shadow 0.3s ease;
+  }
+  
+  .small img:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  }
+  

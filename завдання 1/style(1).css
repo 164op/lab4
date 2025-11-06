@@ -1,0 +1,42 @@
+.card-container {
+    width: 240px;
+    background: #eee;
+    border: 1px solid #a1a1a1;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: sans-serif;
+    text-align: center;
+  }
+  .card-image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 10px;
+  }
+  .card-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  .card-text {
+    font-size: 14px;
+    margin: 2px 0;
+  }
+  .card-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+  .btn-edit,
+  .btn-delete {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+  }
+  .btn-edit {
+    background: #4caf50;
+  }
+  .btn-delete {
+    background: #d32f2f;
+  }
